@@ -12,7 +12,7 @@
 
 ## 2. 사용자가 Claude에 입력한 정보
 
-사용자가 Claude와 대화하며 입력하거나 첨부한 정보(조합원 이름, 주소, 서류 스캔본 등)는 Anthropic의 Claude 서비스 안에서 처리되며, Anthropic의 개인정보처리방침(https://www.anthropic.com/legal/privacy)을 따릅니다. 이 플러그인 제공자에게는 전달되지 않습니다.
+사용자가 Claude와 대화하며 입력하거나 첨부한 정보(조합원 이름, 주소, 서류 스캔본 등)는 Anthropic의 Claude 서비스 안에서 처리되며, Anthropic의 개인정보처리방침을 따릅니다. 이 플러그인 제공자에게는 전달되지 않습니다.
 
 ## 3. 주민등록번호 등 민감정보
 
@@ -24,8 +24,8 @@
 
 ## 5. 문의
 
-https://github.com/umsang76/gpai/issues
+플러그인 제공자(콘탱고파트너스)에게 문의하세요.
 
 ---
 
-**English summary:** This plugin only provides instructions (skills) to Claude. It has no server, network calls, or executable code, and the publisher collects, stores, or receives no personal data. Anything you share in your Claude conversation is processed by Anthropic under its privacy policy. Contact: https://github.com/umsang76/gpai/issues
+**English summary:** This plugin only provides instructions (skills) to Claude. It has no server, network calls, or executable code, and the publisher collects, stores, or receives no personal data. Anything you share in your Claude conversation is processed by Anthropic under its privacy policy. Contact: Contango Partners.
